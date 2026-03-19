@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ícone círculo cromático">
+  <defs>
+    <clipPath id="wheel-clip">
+      <circle cx="32" cy="32" r="30" />
+    </clipPath>
+  </defs>
+
+  <rect width="64" height="64" fill="#f6f8fb" />
+
+  <g clip-path="url(#wheel-clip)">
+    <path d="M32 32 L32 2 L47 6 Z" fill="#e53935" />
+    <path d="M32 32 L47 6 L58 17 Z" fill="#f4511e" />
+    <path d="M32 32 L58 17 L62 32 Z" fill="#fb8c00" />
+    <path d="M32 32 L62 32 L58 47 Z" fill="#fdd835" />
+    <path d="M32 32 L58 47 L47 58 Z" fill="#7cb342" />
+    <path d="M32 32 L47 58 L32 62 Z" fill="#26a69a" />
+    <path d="M32 32 L32 62 L17 58 Z" fill="#29b6f6" />
+    <path d="M32 32 L17 58 L6 47 Z" fill="#1e88e5" />
+    <path d="M32 32 L6 47 L2 32 Z" fill="#3949ab" />
+    <path d="M32 32 L2 32 L6 17 Z" fill="#5e35b1" />
+    <path d="M32 32 L6 17 L17 6 Z" fill="#8e24aa" />
+    <path d="M32 32 L17 6 L32 2 Z" fill="#d81b60" />
+  </g>
+
+  <circle cx="32" cy="32" r="30" fill="none" stroke="#101828" stroke-width="2" opacity="0.22" />
+  <circle cx="32" cy="32" r="11" fill="#f6f8fb" stroke="#101828" stroke-width="1.6" opacity="0.9" />
+</svg>
